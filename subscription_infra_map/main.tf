@@ -55,7 +55,8 @@ module "ddos_protection_plan" {
 data "azurerm_client_config" "current" {}
 
 module "naming" {
-  source = "Azure/naming/azurerm"
+  source  = "Azure/avm-utl-naming/azure"
+  version = "0.3.0"
 }
 
 module "storage_accounts" {
